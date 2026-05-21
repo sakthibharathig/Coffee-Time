@@ -1,0 +1,258 @@
+*{
+    font-family: 'Montserrat';
+    color: white;
+}
+nav{
+    position: sticky;
+    top: 0;
+    background-color: #222831;
+    padding: 10px 0px;
+    z-index: 10;
+}
+body{
+    background-color: #222831;
+    margin: 0;
+}
+nav li{
+    display: inline;
+}
+ul{
+    margin: 0px;
+    padding: 20px;
+    word-spacing: 25px;
+    font-size: 20px;
+    font-weight: bold;
+}
+ul img{
+    float:right;
+    position: relative;
+    top:-10px;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline solid #29a19c 3px;
+}
+h1{
+    font-family: 'Grand Hotel';
+    font-size: 120px;
+    font-weight: normal;
+} 
+h2{
+    font-family: 'Grand Hotel';
+    font-size: 80px;
+    font-weight: normal;
+} 
+h4{
+    font-size: 26px;
+}
+p{
+    font-size: 14px;
+}
+.headline div *{
+    margin:15px;
+}
+.headline{
+    background-color: #222831;
+    display: flex;
+    padding-left: 30px;
+}
+.headline2, .headline3, .headline4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 30px;
+}
+
+.headline2{
+    background-color: #29a19c;
+}
+.headline3, .headline4{
+    background-color: #222831;
+}
+.headline2 h1, .headline3 h1, .headline4 h1{
+    width: 50%;
+    line-height: 120px;
+}
+.headline2 div, .headline3 div{
+    padding-left:10%;
+}
+.headline2 p, .headline3 p, .headline4 p{
+    font-size: 16px;
+    line-height: 26px;
+    width: 90%;
+}
+div[align="right"]{
+    padding: 5% 10% 3%;
+}
+div[align="left"]{
+    padding: 5% 10% 3%;
+    width: 50%;
+}
+.hotCoffee{
+    text-align: right;
+    direction: rtl;
+    margin-right: 15%;
+}
+button{
+    padding: 6px 16px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+}
+button:hover{
+    transform: scale(1.1);
+    background-color: white !important;
+}
+.headline button{
+    background-color: #29a19c;
+}
+.headline button:hover{
+    color: #29a19c;
+}
+.headline2 button{
+    background-color: #222831;
+}
+.headline2 button:hover{
+    color: #222831;
+}
+.headline3 button, .headline4 button, .voucher button{
+    background-color: #29a19c;
+}
+.headline3 button:hover, .headline4 button:hover, .voucher button:hover{
+    color: #29a19c;
+}
+.headline img[alt^="coffee"]{
+    position: absolute;
+    right: 0;
+    bottom: 50px;
+    clip-path: url(#shape1 );
+    /*clip-path:path("M439.65,37.54c0,10.85,0,61.71,0,72.56,0,57.7,0,132.34,0,190H.14A134.58,134.58,0,0,1,22.7,227.7a123.21,123.21,0,0,1,41.67-38,121.62,121.62,0,0,1,35-12.81,144.76,144.76,0,0,0,33.7-12.55c29.68-15.52,50.71-39.82,57.32-53.68.89-1.87,4.79-10.41,11.26-21.49,0,0,2.43-4.16,4.8-7.9,24.08-38,61.9-59.42,61.9-59.42C282,14.14,306.53.6,340.82.15c31.51-.41,55,10.47,64.38,14.92A154.57,154.57,0,0,1,439.65,37.54Z");*/
+}
+#shape1{
+    transform:translate(120px,0) scale(1);
+}
+.divider{
+    position: relative;
+    margin-top: -12%;
+    margin-bottom: -1%;
+}
+
+.divider3{
+    margin-top: -30px;
+    margin-bottom: -1%;
+    overflow: hidden;
+    position: relative;
+}
+.divider3 svg{
+    width: 110%;
+}
+.floatingPics img{
+    position: relative;
+    opacity: 0.5;
+    width: 50px;
+}
+.voucher h1{
+    margin: 20px;
+}
+
+table{
+    text-align: center;
+}
+.branch h2{
+    margin: 20px;
+}
+.branch p{
+    padding: 0 18%;
+    line-height: 150%;
+}
+.branch button{
+    background-size: cover;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    padding-bottom:20px;
+    width:200px;
+    height: 60px;
+    margin: 15px;
+    background-image: url(images/SVG/button.svg);
+}
+.branch button:hover{
+    background-color: transparent !important;
+    transform: scale(1.1);
+    background-size: cover;
+    color:#29a19c;
+    background-image: url(images/SVG/button_.svg);
+}
+.reviews{
+    display: flex;
+    flex-wrap: wrap;
+}
+.reviews h2{
+    width: 100%;
+    margin-bottom: 50px;
+}
+.reviews p{
+    font-size: 20px;
+    line-height: 25px;
+    width: 85%;
+}
+.reviews p:nth-child(2){
+    font-family: 'Grand Hotel' !important;
+    font-size: 40px;
+    font-weight: normal;
+}
+.reviews div{
+    width: 30%;
+    padding: 0 10%;
+}
+.timings{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    height: 80vh;
+    background-color: #29a19c;
+}
+.timings *{
+    width: 100%;
+}
+.timings p{
+    font-size: 20px;
+    line-height: 25px;
+    margin: 0;
+}
+.timings :nth-child(odd){
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+.timings :nth-child(even){
+    font-weight: bold;
+    margin-bottom: 0;
+}
+footer{
+    display: flex;
+    background-color: #29a19c;
+    justify-content: center;
+    padding: 3%;
+}
+footer ul{
+    padding: 20px 0;
+}
+footer li{
+    font-size: 16px;
+    font-weight: normal;
+    word-spacing: normal;
+    list-style-type: none;
+    line-height: 200%;
+}
+.fa {
+    font-size: 30px !important;
+    text-align: center;
+    text-decoration: none;
+    padding: 10px;
+    color: white;
+}
+.fa:hover {
+    color:#222831;
+}
